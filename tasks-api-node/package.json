@@ -1,0 +1,23 @@
+{
+  "name": "tasks-api-node",
+  "version": "1.0.0",
+  "description": "API CRUD de tarefas em Node.js com importação CSV usando csv-parse",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "import:csv": "node import-csv.js"
+  },
+  "keywords": [
+    "nodejs",
+    "api",
+    "crud",
+    "csv-parse"
+  ],
+  "author": "Gabriel Afonso de Moraes Pinheiro",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^5.5.6"
+  }
+}
